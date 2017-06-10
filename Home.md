@@ -4,5 +4,5 @@ This is the first assignment for the course Web Development. In this assignment,
 * Source
 * Documentation
 
-Inside the source folder is ****index.html which contains the required html code as specified in the assignment.
-Inside the Documentation folder are the images that is used in the index.html file.
+Inside the source folder is **index.html** which contains the required html code as specified in the assignment.
+Inside the Documentation folder are the images that is used in the **index.html** file.
